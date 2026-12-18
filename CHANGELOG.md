@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- `bitmovin login` uses a new OAuth client ID (`5fec5c2f-c8fe-4663-ad0b-9ac1cae1aaf1`). The previous client no longer exists, so older versions fail at login until upgraded; `BITMOVIN_OAUTH_CLIENT_ID` overrides the default for those. Existing OAuth sessions have to log in again.
+
 ## [0.7.0] - 2026-08-17
 
 ### Added

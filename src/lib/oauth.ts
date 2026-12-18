@@ -10,7 +10,7 @@ import type {OAuthSession} from './config.js';
 const DEFAULT_ISSUER = 'https://goofy-wing-xkrz7yoids.projects.oryapis.com';
 const DEFAULT_AUTHORIZE_PATH = '/oauth2/auth';
 const DEFAULT_TOKEN_PATH = '/oauth2/token';
-const DEFAULT_CLIENT_ID = 'f0c655e4-564f-486a-ad39-e07bc29d2032';
+const DEFAULT_CLIENT_ID = '5fec5c2f-c8fe-4663-ad0b-9ac1cae1aaf1';
 const DEFAULT_SCOPE = 'openid offline_access';
 // Fixed loopback port — the OAuth client only accepts a literal pre-registered
 // redirect URI, so we cannot pick an ephemeral port at runtime.

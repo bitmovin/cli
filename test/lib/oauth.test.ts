@@ -36,7 +36,7 @@ describe('resolveEndpoints', () => {
     const ep = resolveEndpoints();
     expect(ep.authorizeUrl).toMatch(/\/oauth2\/auth$/);
     expect(ep.tokenUrl).toMatch(/\/oauth2\/token$/);
-    expect(ep.clientId).toBe('f0c655e4-564f-486a-ad39-e07bc29d2032');
+    expect(ep.clientId).toBe('5fec5c2f-c8fe-4663-ad0b-9ac1cae1aaf1');
   });
 
   it('honors BITMOVIN_OAUTH_ISSUER override', async () => {
