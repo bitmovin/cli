@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Bumped dependencies within their existing semver ranges to clear the critical and most high-severity Dependabot alerts: `js-yaml` 4.3.3, `smol-toml` 1.9.1, `ajv` 8.20.0 (pulls `fast-uri` 3.1.9), the `brace-expansion` override to `^5.0.11`, and a regenerated lockfile that brings in `vite` 8.4.5 / `vitest` 4.1.12 and `tar` 7.5.22. The remaining `npm audit` findings need major upgrades of `@oclif/core` (5.x) and `@oclif/plugin-plugins` (7.x) and are left for a separate change.
+
 ## [0.7.0] - 2026-08-17
 
 ### Added
